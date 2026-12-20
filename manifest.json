@@ -1,786 +1,3002 @@
 [
   {
+    "id": "1867390003",
+    "title": "EXPLOSIVES",
+    "icon": "https://images.steamusercontent.com/ugc/785239053017065461/640EEDFECF350886D9A82920B87454FD4AAC17D2/",
+    "size_mb": 0.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1867390003.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "1881725268",
+    "title": "ifrit jr.",
+    "icon": "https://images.steamusercontent.com/ugc/773981410533031049/E6D18DDFD9CA57031421184FC4A0D375DFEC0F16/",
+    "size_mb": 0.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1881725268.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "1883001300",
+    "title": "Aetherball",
+    "icon": "https://images.steamusercontent.com/ugc/781862709887254065/BE9E15AE9E1B980D444CD0CD52C54A68380BF38C/",
+    "size_mb": 1.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1883001300.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "1898568818",
+    "title": "Timothy",
+    "icon": "https://images.steamusercontent.com/ugc/762724151523937846/6B9469FD5AFD08F8BFB28C5B59CA0756C843EB34/",
+    "size_mb": 0.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1898568818.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "1898782296",
+    "title": "Shy Guy",
+    "icon": "https://images.steamusercontent.com/ugc/14730208858972738515/7E6ADD13526969B978C0272F57E3AE3CB358E489/",
+    "size_mb": 1.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1898782296.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "1901522876",
+    "title": "Phanto",
+    "icon": "https://images.steamusercontent.com/ugc/1830149806078488625/355DDF7266A96089EB4F26333001449C61FF6611/",
+    "size_mb": 0.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1901522876.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "1906054947",
+    "title": "Tweeter",
+    "icon": "https://images.steamusercontent.com/ugc/1830149806078487764/7A9586DE89DB5F50DD73ED7877013F466B365FFC/",
+    "size_mb": 0.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1906054947.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "1907341108",
+    "title": "Final Destination",
+    "icon": "https://images.steamusercontent.com/ugc/766103125872278287/C6B88A1B653911DB3DE04B37228BAB4A366DB6DB/",
+    "size_mb": 6.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1907341108.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "1907873468",
+    "title": "Emperor's Lair",
+    "icon": "https://images.steamusercontent.com/ugc/766103125880377787/5EDED94C49E314E71BB333B9E3BABF913E26DE31/",
+    "size_mb": 0.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1907873468.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "1909704309",
+    "title": "Subcon",
+    "icon": "https://images.steamusercontent.com/ugc/10497468825602443378/34D2CEE9CA35452791954117CD34810BDC3637AF/",
+    "size_mb": 17.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1909704309.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "1924848558",
+    "title": "Mechlair",
+    "icon": "https://images.steamusercontent.com/ugc/2414579125049829525/11ED74105C8524CED46B8AA6B02D0FF33D9DBA98/",
+    "size_mb": 0.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1924848558.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "1928202100",
+    "title": "Tiny stage",
+    "icon": "https://images.steamusercontent.com/ugc/786371856222929506/A244B2AB6D3563956E9B360127680CFF61D5E0AA/",
+    "size_mb": 0.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1928202100.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "1928743465",
+    "title": "Toy Box World",
+    "icon": "https://images.steamusercontent.com/ugc/801008555013428536/6B7F4746F2A60F8280F4B1AC68068B55F58DB523/",
+    "size_mb": 8.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1928743465.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "1935053337",
+    "title": "Mollo (TEST)",
+    "icon": "https://images.steamusercontent.com/ugc/789751372431110288/87400D76DBD87F8049FBAF10DAD976721178E051/",
+    "size_mb": 1.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1935053337.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "1959363658",
+    "title": "Desert",
+    "icon": "https://images.steamusercontent.com/ugc/772863840223259914/0C581FB1B8E6287898758DCAD5C87AA9D535C28D/",
+    "size_mb": 3.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1959363658.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "1967487025",
+    "title": "Shadow",
+    "icon": "https://images.steamusercontent.com/ugc/775116386176839928/3E23AC540EB0E9A6580B00301186C7F27240E768/",
+    "size_mb": 4.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1967487025.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "1970091151",
+    "title": "Condorito",
+    "icon": "https://images.steamusercontent.com/ugc/780746176041797334/9268EC267AFD893821618A31CEC948D320B0C1C1/",
+    "size_mb": 2.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1970091151.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "1991444674",
+    "title": "Airship Ride",
+    "icon": "https://images.steamusercontent.com/ugc/792007279997415197/59872AD8C2F01087A5017B817601E50D390F8851/",
+    "size_mb": 17.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/1991444674.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2001452033",
+    "title": "X-Factor buddy",
+    "icon": "https://images.steamusercontent.com/ugc/789756533610506841/C433F6623BB87CC1AB16BD93ADBE5AE651E74F3D/",
+    "size_mb": 0.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2001452033.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "2002126072",
+    "title": "Green Hill Zone",
+    "icon": "https://images.steamusercontent.com/ugc/1467563585496182611/C0C0F753B3B368A76C4A85F5D2F665C9E2317564/",
+    "size_mb": 24.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2002126072.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2019181685",
+    "title": "Smollo",
+    "icon": "https://images.steamusercontent.com/ugc/794261971264842480/909EFAFA3D4FA7F30EF2595208C4FA76E6CF4705/",
+    "size_mb": 0.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2019181685.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "2039270365",
+    "title": "Sanctuary",
+    "icon": "https://images.steamusercontent.com/ugc/1005932758868657189/F7996A4DDB1C19795CCEC8160600E44C2E582CB3/",
+    "size_mb": 7.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2039270365.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2075202278",
+    "title": "Thanos",
+    "icon": "https://images.steamusercontent.com/ugc/1011564883558118284/4222EB9D727A063AADA755EC6971DD527056FC37/",
+    "size_mb": 1.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2075202278.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2091041379",
+    "title": "Thanos over Heaven, Plus ULTRA",
+    "icon": "https://images.steamusercontent.com/ugc/1007062354469133375/9E06AF9C16892D131AF879908D9BB321EDDF6F0A/",
+    "size_mb": 1.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2091041379.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2100190571",
+    "title": "Overclocked Mechlair",
+    "icon": "https://images.steamusercontent.com/ugc/1023951696840614730/AD120556A8AF1EB3563B7D90C266323B6BA7A95D/",
+    "size_mb": 0.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2100190571.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2124253366",
+    "title": "Slayer",
+    "icon": "https://images.steamusercontent.com/ugc/1050975298004880268/7BC6A83EA810D2874CF3DFAC2F1FE7CBAA2B6575/",
+    "size_mb": 4.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2124253366.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2142159670",
+    "title": "Bo-tei Empire",
+    "icon": "https://images.steamusercontent.com/ugc/1286289980632547642/2107D4322D382728634310C762A7F671028B3BE8/",
+    "size_mb": 14.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2142159670.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2142662749",
+    "title": "Ru & Zo",
+    "icon": "https://images.steamusercontent.com/ugc/1908989304292800056/9618F9C5CD7F66743D22DCBD7C445A10A0A4AA48/",
+    "size_mb": 1.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2142662749.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2146338022",
+    "title": "Suzaku Castle",
+    "icon": "https://images.steamusercontent.com/ugc/1293045649225808182/950DE8369853E39C9EF4B14299A71AD316F4F089/",
+    "size_mb": 5.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2146338022.zip",
+    "cat": "Stages"
+  },
+  {
     "id": "2162127118",
     "title": "Gamecube",
     "icon": "https://images.steamusercontent.com/ugc/1341460461400983033/F410243C4D4D9582221A47DB4EB8C537375BAF56/",
     "size_mb": 1.1,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2162127118.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2162127118.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2171993404",
+    "title": "Dan Furnace",
+    "icon": "https://images.steamusercontent.com/ugc/1475443229686801283/B3A571D19FA1D0D4EEDAE9E6658D9B09B33F5291/",
+    "size_mb": 0.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2171993404.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "2188104094",
+    "title": "Infinite Azure",
+    "icon": "https://images.steamusercontent.com/ugc/1458556297224863517/35E7C63A5627B595B59F9852340AA7F7C3CB9CEB/",
+    "size_mb": 10.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2188104094.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2224631547",
+    "title": "Empire City",
+    "icon": "https://images.steamusercontent.com/ugc/1613933751955821405/EB8B34381BCC5390BB221A355AC7108AC8ACEAC1/",
+    "size_mb": 8.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2224631547.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2256207223",
+    "title": "Vegetable Valley",
+    "icon": "https://images.steamusercontent.com/ugc/1645461889795320907/B42E694E0B913D61D791A4FA45D67D1B84B6D697/",
+    "size_mb": 1.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2256207223.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2256436981",
+    "title": "Jerry Dog",
+    "icon": "https://images.steamusercontent.com/ugc/1658972663524862040/30903029D6AEEECF94766BF54837424027A1ECF0/",
+    "size_mb": 2.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2256436981.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2258161094",
+    "title": "Launch Base Zone",
+    "icon": "https://images.steamusercontent.com/ugc/1647713912911348974/C027E6A78DCA6EB88C2CE1146CFB8D517B746E95/",
+    "size_mb": 1.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2258161094.zip",
+    "cat": "Stages"
   },
   {
     "id": "2258186929",
     "title": "Carnival Night Zone",
     "icon": "https://images.steamusercontent.com/ugc/1647713912911525165/8A8CBF70C4F698F2473A4AF8238CD9569644004A/",
     "size_mb": 0.6,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2258186929.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2258186929.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2285717462",
+    "title": "Sonic",
+    "icon": "https://images.steamusercontent.com/ugc/1612841766711069754/5D261AF995CDEC1654CED28BE0D884364AF24526/",
+    "size_mb": 2.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2285717462.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2291499289",
+    "title": "Cloud Ruins",
+    "icon": "https://images.steamusercontent.com/ugc/1646591178509205495/CBD931110766E8045A0A748F45A1ECAFE0DF59DF/",
+    "size_mb": 3.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2291499289.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2327087831",
+    "title": "Studiopolis Arena",
+    "icon": "https://images.steamusercontent.com/ugc/1658978787084229265/B1F4DBA48DABC93AFFDA0797D067321A5B9538B5/",
+    "size_mb": 145.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2327087831.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2329414968",
+    "title": "Iron Man",
+    "icon": "https://images.steamusercontent.com/ugc/1670238607711855071/DDC9F784DD1423F0C7EC7D538BC7871767AECBC2/",
+    "size_mb": 3.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2329414968.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2349812991",
+    "title": "Earth's Bistro",
+    "icon": "https://images.steamusercontent.com/ugc/1665735725519299495/E42285F12A75F50D816B2C9AD7EBB46E68E27F3B/",
+    "size_mb": 2.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2349812991.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2376167025",
+    "title": "The Poisonless Pacifist",
+    "icon": "https://images.steamusercontent.com/ugc/1763691025547215607/B55547FE5BA56050C95D917A204CDE40FA85CD3F/",
+    "size_mb": 0.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2376167025.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "2392386094",
+    "title": "Chess Of Aether",
+    "icon": "https://images.steamusercontent.com/ugc/1754685185778190912/1BA0F5548A53B6AC28A8FC32BFB7ABFD98AFC1B1/",
+    "size_mb": 5.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2392386094.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2397065097",
+    "title": "Security Hall",
+    "icon": "https://images.steamusercontent.com/ugc/1753559636671800765/4E3CBF2C293092A5EF3915099CD8F0609360C859/",
+    "size_mb": 10.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2397065097.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2397084269",
+    "title": "Amy",
+    "icon": "https://images.steamusercontent.com/ugc/1753559636671889608/CACFFDC18C15A52F62CAE65F4DF39F623A01F3EB/",
+    "size_mb": 6.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2397084269.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2398771711",
+    "title": "Guilty Gear Strive Combo Counter",
+    "icon": "https://images.steamusercontent.com/ugc/1750182146796816729/0F2E4CE772B27FED9D2668757731405BEAB8249E/",
+    "size_mb": 0.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2398771711.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "2400287174",
+    "title": "Rivals of Fighter",
+    "icon": "https://images.steamusercontent.com/ugc/1769322602469358348/9888EF7211379AB7AC7CFF6750F47947BF6F30D9/",
+    "size_mb": 7.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2400287174.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2419101809",
+    "title": "Training Room",
+    "icon": "https://images.steamusercontent.com/ugc/1761442933978083725/AA33946E3176F4691E0CFC8B843841A2904990F3/",
+    "size_mb": 13.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2419101809.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2428587317",
+    "title": "Zogo",
+    "icon": "https://images.steamusercontent.com/ugc/1814363035667871228/51F7227756C058865C8FBCBE046FD53F74C19D12/",
+    "size_mb": 2.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2428587317.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2477469552",
+    "title": "Rivals of SLAM",
+    "icon": "https://images.steamusercontent.com/ugc/1813239499465224546/20593E0A4DC271C0414136EE9ABF54C9293488C2/",
+    "size_mb": 5.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2477469552.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2501476095",
+    "title": "Screechheart",
+    "icon": "https://images.steamusercontent.com/ugc/1756946703620330448/24B955CE2A07B47AAB043129F86D3BC278EFF840/",
+    "size_mb": 1.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2501476095.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2501950434",
+    "title": "Aleira",
+    "icon": "https://images.steamusercontent.com/ugc/1755820943821683866/B3DD5471C50EB1661E9FA22DDC729F349B70F25B/",
+    "size_mb": 1.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2501950434.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2506089128",
+    "title": "Stoneborn Tower",
+    "icon": "https://images.steamusercontent.com/ugc/1758073052769346238/DC7C7E6DAA795706A61A1179C86B09D5A1D64D03/",
+    "size_mb": 0.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2506089128.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2536221441",
+    "title": "Smear",
+    "icon": "https://images.steamusercontent.com/ugc/1815524999018884895/9C6D80C9295B10EA6040F064362B418ABD1317AB/",
+    "size_mb": 0.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2536221441.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2545216686",
+    "title": "Tails",
+    "icon": "https://images.steamusercontent.com/ugc/2108305178675958239/E747B983EFA0C4E4A5E0F73B841DA3A1B8C4039C/",
+    "size_mb": 2.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2545216686.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2555683408",
+    "title": "Monarch Lite",
+    "icon": "https://images.steamusercontent.com/ugc/1691649584310272716/D475575D2983B67466D1BE1E3EA0819473D9F101/",
+    "size_mb": 5.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2555683408.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2596714950",
+    "title": "Nostalgia Critic Dome",
+    "icon": "https://images.steamusercontent.com/ugc/1704038623421461298/460C6FF79C4A0815BF3337A6B9534F37929CBD33/",
+    "size_mb": 17.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2596714950.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2600669962",
+    "title": "Future City Raceway",
+    "icon": "https://images.steamusercontent.com/ugc/1679269251871521431/98366849DD8A303C31950EE6875C8FC7DB21EEB5/",
+    "size_mb": 8.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2600669962.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2600720374",
+    "title": "Dexter",
+    "icon": "https://images.steamusercontent.com/ugc/1699535421866230210/A11B11787EB892504C959D02EFF9896B5843FF0F/",
+    "size_mb": 0.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2600720374.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2611101267",
+    "title": "D. Smuggler",
+    "icon": "https://images.steamusercontent.com/ugc/5103172932263389619/0FBFD4C86ADCB8B02A79357D08BC9013D22E6709/",
+    "size_mb": 3.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2611101267.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2671466480",
+    "title": "Bermaharajalela Comp Build",
+    "icon": "https://images.steamusercontent.com/ugc/1843658007859637759/411B8E5C4A71C202E61F4368975062CF08A86C4E/",
+    "size_mb": 4.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2671466480.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2683331001",
+    "title": "Raccoon City Rooftop",
+    "icon": "https://images.steamusercontent.com/ugc/1856043988753773388/95E4F33BA8C3BF8C026F66D773F1763131892D95/",
+    "size_mb": 12.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2683331001.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2691465797",
+    "title": "Viridian Forest",
+    "icon": "https://images.steamusercontent.com/ugc/1825645452868560962/76FEE2A5A26F03B50297FC0AED98548F6DE7153C/",
+    "size_mb": 16.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2691465797.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2692848277",
+    "title": "Oscorp",
+    "icon": "https://images.steamusercontent.com/ugc/1849294930838660760/46327FDD87C2F4A9D86CBC80A8F66C393FF6D6E4/",
+    "size_mb": 21.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2692848277.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2696825114",
+    "title": "Kamiki Village",
+    "icon": "https://images.steamusercontent.com/ugc/1862800022615718543/3C594AD6566411AEFF82AE80C3DCB577FDE5B2EC/",
+    "size_mb": 12.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2696825114.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2719479700",
+    "title": "Tally Hall",
+    "icon": "https://images.steamusercontent.com/ugc/1863927929089562007/8E00B7CBBBB8B0761D518D161F4BAF06F3F885D3/",
+    "size_mb": 99.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2719479700.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2719512396",
+    "title": "Time Chamber",
+    "icon": "https://images.steamusercontent.com/ugc/1857172427747726350/CBB21ED5C4AEFFB8037BCC5AE68534D4D41250AF/",
+    "size_mb": 73.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2719512396.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2750608544",
+    "title": "Eventide",
+    "icon": "https://images.steamusercontent.com/ugc/1807635600540699524/F6795B93EE5B883515CC4A727039CDE22316B013/",
+    "size_mb": 1.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2750608544.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2750774170",
+    "title": "M.O.D.O.K.",
+    "icon": "https://images.steamusercontent.com/ugc/1807635600541437433/5D00DD3DE1AB24CE7384274A3D06BE85F326F97E/",
+    "size_mb": 5.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2750774170.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2765639231",
+    "title": "TF2 Clairen",
+    "icon": "https://images.steamusercontent.com/ugc/1825651231290499566/117B085CEECEB24BFF66F1EFA623CE139551583E/",
+    "size_mb": 1.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2765639231.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "2783931590",
+    "title": "District Court Crus",
+    "icon": "https://images.steamusercontent.com/ugc/1813268671846107000/F238D437CE9DE6056EBBF5FD6DB3124365F8F01C/",
+    "size_mb": 8.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2783931590.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2795529426",
+    "title": "Cog",
+    "icon": "https://images.steamusercontent.com/ugc/1848173562354890049/696CCE17790DCAE2A13490D29E432A09B37D4EDD/",
+    "size_mb": 0.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2795529426.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2808747456",
+    "title": "Air Man's Stage",
+    "icon": "https://images.steamusercontent.com/ugc/1858309493986646511/EAFA8049E41C208825EBF41170CE3FB42DF16CBD/",
+    "size_mb": 3.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2808747456.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2823383968",
+    "title": "SSL Mallow",
+    "icon": "https://images.steamusercontent.com/ugc/1877452817731217863/B9CEAB1AE7E7C7049DF0C29F95395747C1D81A91/",
+    "size_mb": 0.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2823383968.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2825430715",
+    "title": "Kanos",
+    "icon": "https://images.steamusercontent.com/ugc/1806528491934366678/BDFD5746BBF4778FD63C8A02B161A4AEACEC031A/",
+    "size_mb": 4.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2825430715.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2828507447",
+    "title": "SSL Net Battlefield",
+    "icon": "https://images.steamusercontent.com/ugc/1841425022879652467/C08DC05762F398D8CFFC99473B2F241F8EBAA5F1/",
+    "size_mb": 2.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2828507447.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2853873678",
+    "title": "Tank",
+    "icon": "https://images.steamusercontent.com/ugc/1786261025723692321/434FDF8D3D7EDC967C565B052047CEE371FEB716/",
+    "size_mb": 0.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2853873678.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2882794266",
+    "title": "Mercy",
+    "icon": "https://images.steamusercontent.com/ugc/5106550631985050963/1AA438AF13C82C1C7B5742822439CAC2A0B55483/",
+    "size_mb": 0.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2882794266.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "2885762704",
+    "title": "Rivals of Serve",
+    "icon": "https://images.steamusercontent.com/ugc/1893228189116681733/3B45994FECF4AA56F3BFB39741F40D86D2A7ABCB/",
+    "size_mb": 19.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2885762704.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2917111020",
+    "title": "Caterpie",
+    "icon": "https://images.steamusercontent.com/ugc/2023838677478670526/BB512977B57F84A18066D02C014F3F200F4E413C/",
+    "size_mb": 1.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2917111020.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2924948563",
+    "title": "Knuckles",
+    "icon": "https://images.steamusercontent.com/ugc/2545178615698769877/0CAC4C4ED7D5028B5C506820FF11060050096F15/",
+    "size_mb": 1.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2924948563.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2942836753",
+    "title": "St. Petersburg",
+    "icon": "https://images.steamusercontent.com/ugc/2014835831034549498/BA5459B0A110FFE9B6785B3DF16ACA6D6BBEB15A/",
+    "size_mb": 5.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2942836753.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2961407681",
+    "title": "Sparkman(ASSIST)",
+    "icon": "https://images.steamusercontent.com/ugc/2064379228451952809/C6281689768587967371D68767C8A92B82739196/",
+    "size_mb": 0.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2961407681.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "2979357415",
+    "title": "King",
+    "icon": "https://images.steamusercontent.com/ugc/2057627333612504277/1100C5053DB15D7CC9C0AC6F09CB7C6DC6B8E14C/",
+    "size_mb": 3.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2979357415.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2985454011",
+    "title": "SSL The Dolphin",
+    "icon": "https://images.steamusercontent.com/ugc/2504641605478715060/4D207435884352408BACE9BC4C38D2A0BBFEDEF7/",
+    "size_mb": 1.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2985454011.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2989776522",
+    "title": "Dr. Eggman",
+    "icon": "https://images.steamusercontent.com/ugc/40076514771260373/75ED6EADBB4CD5492ED050FF00E9ECFB77CD202A/",
+    "size_mb": 11.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2989776522.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2989788952",
+    "title": "Egg Carrier",
+    "icon": "https://images.steamusercontent.com/ugc/2064385026129257455/B9C1374BCEF10E5369ACEF282A525B44F12EC129/",
+    "size_mb": 29.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2989788952.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "2996693683",
+    "title": "Saibaman (Assist)",
+    "icon": "https://images.steamusercontent.com/ugc/10634117300010524495/BD5E30E3B9B3E1D21CC9912D123033DAECD56D34/",
+    "size_mb": 0.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2996693683.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "2996871838",
+    "title": "Vegeta",
+    "icon": "https://images.steamusercontent.com/ugc/18356472105350053677/1F015790A6D5F633189C2EE25338D8445E716EBD/",
+    "size_mb": 24.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2996871838.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "2996875158",
+    "title": "DBFZ Rocky Field",
+    "icon": "https://images.steamusercontent.com/ugc/2028357406329759768/BF61B131A8BAFFD5CD095052E866C4E68444305A/",
+    "size_mb": 45.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/2996875158.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3010963151",
+    "title": "Kazemon",
+    "icon": "https://images.steamusercontent.com/ugc/2062136939642048634/FF67F7BB3D6802B73B5035DE0114E04C57EBC7AA/",
+    "size_mb": 2.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3010963151.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3015784460",
+    "title": "Destroyer-lite",
+    "icon": "https://images.steamusercontent.com/ugc/2061011885080087603/A35A5644577487B928EC7DE847BC9D3E33DF1AA3/",
+    "size_mb": 0.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3015784460.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3022292378",
+    "title": "Aether Coin",
+    "icon": "https://images.steamusercontent.com/ugc/2057635243230361977/507DE3980B34314A56B4AAD9FE99A3FE132C29D5/",
+    "size_mb": 0.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3022292378.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3024952701",
+    "title": "Multigrain Fields",
+    "icon": "https://images.steamusercontent.com/ugc/2027236669267680143/72B93AA8AF32FCD1C17A4F7C60A52170021D9BEE/",
+    "size_mb": 8.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3024952701.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3036221170",
+    "title": "Metallic Madness",
+    "icon": "https://images.steamusercontent.com/ugc/2074526368858764606/DE4F59DD7BB271D3641D163DF6B481F2D6D5A6A2/",
+    "size_mb": 15.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3036221170.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3039831352",
+    "title": "Sonic",
+    "icon": "https://images.steamusercontent.com/ugc/2495630600674622893/2CF5DD53E0E321F336B1C6F2286D28236F005970/",
+    "size_mb": 6.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3039831352.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3039835227",
+    "title": "Windy Valley",
+    "icon": "https://images.steamusercontent.com/ugc/2073401012925561419/DDC11571463E235BEE5F8BF136BBD2730AF030F3/",
+    "size_mb": 3.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3039835227.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3049669605",
+    "title": "Maya Fey (ASSIST)",
+    "icon": "https://images.steamusercontent.com/ugc/2129697998517256522/7553CC65D295102E3B8BEBC8D9C2E2D165682576/",
+    "size_mb": 0.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3049669605.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3055776247",
+    "title": "Venom",
+    "icon": "https://images.steamusercontent.com/ugc/2144335243376029331/58FAA23DE88B34B3F3C73970A868F5C4FE55A14C/",
+    "size_mb": 3.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3055776247.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3065149273",
+    "title": "Chao",
+    "icon": "https://images.steamusercontent.com/ugc/2100425780488519323/E9FD9A118D49BBA3CB4F217DF91C44E2EC562771/",
+    "size_mb": 1.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3065149273.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3136624771",
+    "title": "Happy Together Battlefield",
+    "icon": "https://images.steamusercontent.com/ugc/2297465338537082530/E2E7BFF3C4AE43116B6E12C829320BC12C6D37F4/",
+    "size_mb": 9.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3136624771.zip",
+    "cat": "Stages"
   },
   {
     "id": "3139095301",
     "title": "Fuchsia",
     "icon": "https://images.steamusercontent.com/ugc/2360517541603006292/73483787EE5DA6D05998E5845DEF1DC354FDD24B/",
     "size_mb": 3.3,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3139095301.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3139095301.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3147301883",
+    "title": "Pale Fuki",
+    "icon": "https://images.steamusercontent.com/ugc/2321110410934969737/D04F9CE282F3D1141253C0DEEBE01DE347FC77F0/",
+    "size_mb": 1.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3147301883.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3158143017",
+    "title": "Combat in the Ruins",
+    "icon": "https://images.steamusercontent.com/ugc/2322237579643215850/A78B507AA515C8E492AADDDD5537A74800BAF2C1/",
+    "size_mb": 3.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3158143017.zip",
+    "cat": "Stages"
   },
   {
     "id": "3210636829",
     "title": "Super Mario.EXE Version 4",
     "icon": "https://images.steamusercontent.com/ugc/14798752404999347383/35737655A1975E809973A034355633F58D1B927E/",
     "size_mb": 0.5,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3210636829.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3210636829.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3280566460",
+    "title": "Purpletory",
+    "icon": "https://images.steamusercontent.com/ugc/2519282917692354156/C9F87A68F3A5819F52E43387059576825A7B40F3/",
+    "size_mb": 32.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3280566460.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3303516831",
+    "title": "Ultimate Pale Fuki Fujisaki",
+    "icon": "https://images.steamusercontent.com/ugc/2475375816967625962/9745BF1DC40094C9F2171387AF9AD76CEEB040F2/",
+    "size_mb": 3.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3303516831.zip",
+    "cat": "Characters"
   },
   {
     "id": "3306757248",
     "title": "Afterlife (Konosuba)",
     "icon": "https://images.steamusercontent.com/ugc/2509153449206719559/F8105CAFF9D424FDF0B195F5D18506A88A0D2D84/",
     "size_mb": 1.6,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3306757248.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3306757248.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3328225666",
+    "title": "Amity Colosseum",
+    "icon": "https://images.steamusercontent.com/ugc/2374047996710944347/201DCC2902CD06C6ADE6F80D1F77BA6EC767F019/",
+    "size_mb": 41.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3328225666.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3338841781",
+    "title": "Amy Rose",
+    "icon": "https://images.steamusercontent.com/ugc/11609439952285813568/17F7CF10B62F1212041AB10A6020F35E133A98D7/",
+    "size_mb": 6.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3338841781.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3338845393",
+    "title": "Twinkle Park",
+    "icon": "https://images.steamusercontent.com/ugc/15407496832046656679/B2D8E74854424F4635BC423B7CFF9FCB410078C0/",
+    "size_mb": 5.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3338845393.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3376239916",
+    "title": "The Wizard",
+    "icon": "https://images.steamusercontent.com/ugc/53576717528844038/1B61011EFE95A6DC1C4E179690C8FB06C9B186F2/",
+    "size_mb": 0.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3376239916.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3389939502",
+    "title": "Training Stage (MvC2)",
+    "icon": "https://images.steamusercontent.com/ugc/20926872365167205/F89B436878DF2197578B0544B7BD5495D50497E1/",
+    "size_mb": 3.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3389939502.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3459620631",
+    "title": "Cathy Plush",
+    "icon": "https://images.steamusercontent.com/ugc/23188016160338679/F9164A8C128D32DC73EA7100B07CA4217DA0DEF3/",
+    "size_mb": 0.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3459620631.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3471072610",
+    "title": "Tails Doll",
+    "icon": "https://images.steamusercontent.com/ugc/40078417470033272/6CDEFA702AD67B81702772FF53C4C3F4F52E2779/",
+    "size_mb": 1.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3471072610.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3471072913",
+    "title": "Resort Island (Sonic R)",
+    "icon": "https://images.steamusercontent.com/ugc/40078417470034679/B3E3E247BFC348459BE4983126580C3C93DD544B/",
+    "size_mb": 13.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3471072913.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3507983508",
+    "title": "Eye Break",
+    "icon": "https://images.steamusercontent.com/ugc/12302388889579230108/12460172C0319330A5E463A78100847FF4E3D744/",
+    "size_mb": 0.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3507983508.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3517230896",
+    "title": "The Spot",
+    "icon": "https://images.steamusercontent.com/ugc/16973625062532918665/5E5B5324387CE98A7A3F1EAD4457E810054B2571/",
+    "size_mb": 3.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3517230896.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3525450765",
+    "title": "Captain Gristle",
+    "icon": "https://images.steamusercontent.com/ugc/16859138397618457839/BA510BD67EC73D01E720BFA0BCE245733C43B9F4/",
+    "size_mb": 13.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3525450765.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3535578029",
+    "title": "Rumbler",
+    "icon": "https://images.steamusercontent.com/ugc/15482650110938697137/E5F9D14CF37E967795F821CDCBFFD14FED8AD9D2/",
+    "size_mb": 8.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3535578029.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3587016508",
+    "title": "Skip Leggerday",
+    "icon": "https://images.steamusercontent.com/ugc/13934135391265312190/C924A169C7B9BCE52E0B6A1FF60058F708B0A5D7/",
+    "size_mb": 6.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3587016508.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3621764503",
+    "title": "Spider-Man",
+    "icon": "https://images.steamusercontent.com/ugc/9714154538182859544/A25ED5279FFF391264EC70009F1E0D10A13F1842/",
+    "size_mb": 3.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3621764503.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3633825579",
+    "title": "Gourd Lake",
+    "icon": "https://images.steamusercontent.com/ugc/11147762811992710215/DE74867DE10B865B51CEA8C7BE75B2FD9A2185DC/",
+    "size_mb": 4.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3633825579.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3679802883",
+    "title": "Gold Ship",
+    "icon": "https://images.steamusercontent.com/ugc/15846504463993766613/B354DFEFA69CF7E5EB128B96FB8EE7AF66542F52/",
+    "size_mb": 6.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3679802883.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3689548973",
+    "title": "Not Perfect",
+    "icon": "https://images.steamusercontent.com/ugc/11963280995571330657/FC3EB012CF679C7227A44C6A119428E2ABB5B188/",
+    "size_mb": 15.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3689548973.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3692929374",
+    "title": "TED",
+    "icon": "https://images.steamusercontent.com/ugc/14594015243588972174/3EBE1B8CD4BEE538303292A342F71FD1E2A62F39/",
+    "size_mb": 1.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3692929374.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3701454467",
+    "title": "Party Dash! (Umamusume)",
+    "icon": "https://images.steamusercontent.com/ugc/17243831030877208747/416F14A9CC03E4F4902269FEF52E1FB2B865437C/",
+    "size_mb": 27.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3701454467.zip",
+    "cat": "Stages"
   },
   {
     "id": "3705922532",
     "title": "Hill (S. 2011 & PC)",
     "icon": "https://images.steamusercontent.com/ugc/17562060968001179972/DAA9EAD79B066C6C059F6953F1D2E9E4ECAFDF05/",
     "size_mb": 1.5,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3705922532.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3705922532.zip",
+    "cat": "Stages"
   },
   {
     "id": "3705923195",
     "title": "Hide & Seek / Go Back",
     "icon": "https://images.steamusercontent.com/ugc/13420658073123856221/6068C637E866DC9F4A6A3C674E3FA2BB6732ABDE/",
     "size_mb": 7.2,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3705923195.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3705923195.zip",
+    "cat": "Stages"
   },
   {
     "id": "3705924312",
     "title": "YOU CANT RUN",
     "icon": "https://images.steamusercontent.com/ugc/17401192494882161151/48E8E495BC79E4DEF1C4A484C9CEBD60633F2D44/",
     "size_mb": 1.6,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3705924312.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3705924312.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3740538036",
+    "title": "The Ruined Church DE (Rivals Of Strawy)",
+    "icon": "https://images.steamusercontent.com/ugc/13855652001128490847/C552C3CD76882FE4D4E8C699EFB31DFD8ED0B11F/",
+    "size_mb": 10.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3740538036.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3757142794",
+    "title": "V1 & V2",
+    "icon": "https://images.steamusercontent.com/ugc/15619569474835523935/9618F9C5CD7F66743D22DCBD7C445A10A0A4AA48/",
+    "size_mb": 1.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3757142794.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3765881681",
+    "title": "Chasing Ghost But Poorly Green Screened",
+    "icon": "https://images.steamusercontent.com/ugc/12664752216419263739/FFF222ED8D10E2FCE2C4CAFA15AEC2A89D7E2A8E/",
+    "size_mb": 0.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3765881681.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3767413054",
+    "title": "Squash",
+    "icon": "https://images.steamusercontent.com/ugc/17212828356115208243/B07B2A1267268420759DDF2C448EBA658D65884F/",
+    "size_mb": 0.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3767413054.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3767910093",
+    "title": "Mario (Great War on Terror)",
+    "icon": "https://images.steamusercontent.com/ugc/11168240500409271999/C325D5C10E4B23F0B12D0190F8D4CF530CF9F631/",
+    "size_mb": 2.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3767910093.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3768685603",
+    "title": "Mushroomy Warzone",
+    "icon": "https://images.steamusercontent.com/ugc/10315099480529220746/701FBDB7503CCC8E3AF27A489971A7C5D15FBE40/",
+    "size_mb": 12.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3768685603.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3776563292",
+    "title": "Stage 2 (Golshi's Grand Adventure 2)",
+    "icon": "https://images.steamusercontent.com/ugc/12275356908219549358/7EA524DE7EC3C6BBE9A5DB8F6C02EE1D35D3A5AF/",
+    "size_mb": 17.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3776563292.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3781667730",
+    "title": "City 16",
+    "icon": "https://images.steamusercontent.com/ugc/12448190112741866105/2F4E7447A314ED5B46048D0CFB977C61366B8BBF/",
+    "size_mb": 2.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3781667730.zip",
+    "cat": "Stages"
   },
   {
     "id": "3785985522",
     "title": "Eminem",
     "icon": "https://images.steamusercontent.com/ugc/18293501787928917701/7DC9C4C2C12C45ECDE8FDD4F1C6E95C508E21A4A/",
     "size_mb": 3.5,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3785985522.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3785985522.zip",
+    "cat": "Characters"
   },
   {
     "id": "3786327694",
     "title": "The Eminem Show",
     "icon": "https://images.steamusercontent.com/ugc/9525349021180232171/533CEED809DAD62076BEDB39E88B24C5CB37BD17/",
     "size_mb": 19.8,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3786327694.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3786327694.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3786526852",
+    "title": "Iron Whale",
+    "icon": "https://images.steamusercontent.com/ugc/13842105595200552087/C1577745C31AFD7A2355BA3DB8DECBCC25E424FC/",
+    "size_mb": 2.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3786526852.zip",
+    "cat": "Stages"
   },
   {
     "id": "3786925216",
     "title": "Encore",
     "icon": "https://images.steamusercontent.com/ugc/16408524613069138457/4B218B6383B22D5970F009D72E48067B1A064461/",
     "size_mb": 18.6,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3786925216.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3786925216.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3790985092",
+    "title": "Inkling",
+    "icon": "https://images.steamusercontent.com/ugc/14137210287399356022/AE8B01B96050FB7896EEAC11E291C6D99187216A/",
+    "size_mb": 4.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3790985092.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3791302003",
+    "title": "Isabelle (Animal Crossing)",
+    "icon": "https://images.steamusercontent.com/ugc/11470597745466426162/CB1654D4B2A08963C746CD4DADD661E0C0732A4C/",
+    "size_mb": 2.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3791302003.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3791315156",
+    "title": "Roof",
+    "icon": "https://images.steamusercontent.com/ugc/13451739327422916205/26F541F70F2101E7C34909BC2AA42FA9F58256D2/",
+    "size_mb": 7.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3791315156.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3792245630",
+    "title": "Seth",
+    "icon": "https://images.steamusercontent.com/ugc/14644104112905981353/9DEDDBDD9F8DFFAF3FFD7E809B23BC30CA19EB61/",
+    "size_mb": 2.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3792245630.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3793360266",
+    "title": "An Egg",
+    "icon": "https://images.steamusercontent.com/ugc/14735028122375550864/83D7CA5ABA0D13D8206C445FBBC3761DE70C6337/",
+    "size_mb": 0.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3793360266.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3793664144",
+    "title": "R-R-F",
+    "icon": "https://images.steamusercontent.com/ugc/12106989457706558521/8ABA4CF9F3D7D3BF7B9655BB1105448D4B38D6B8/",
+    "size_mb": 5.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3793664144.zip",
+    "cat": "Stages"
   },
   {
     "id": "3793740733",
     "title": "Kiryu",
     "icon": "https://images.steamusercontent.com/ugc/17644716094425076232/4A74F4EC1C55BA1162532DA7C784D97CBCD7A8E9/",
     "size_mb": 2.8,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3793740733.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3793740733.zip",
+    "cat": "Characters"
   },
   {
     "id": "3794311962",
     "title": "Gouie",
     "icon": "https://images.steamusercontent.com/ugc/9357169975816088582/CFEB909CF63B9B76645EC4ABB742B89FCCB86E80/",
     "size_mb": 1.1,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3794311962.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3794311962.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3794315184",
+    "title": "Doom Guy",
+    "icon": "https://images.steamusercontent.com/ugc/18311969159544758670/04731A1C597F048B813CA2275D84E9811BF51EF1/",
+    "size_mb": 3.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3794315184.zip",
+    "cat": "Characters"
   },
   {
     "id": "3794929755",
     "title": "Mellow",
     "icon": "https://images.steamusercontent.com/ugc/12672434670484904447/4C832BD47D79A1A4D2F3215B0B3F32DD927DD5A2/",
     "size_mb": 0.0,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3794929755.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3794929755.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3795061230",
+    "title": "Treasure Knight",
+    "icon": "https://images.steamusercontent.com/ugc/11597758031561844971/BB24DD0F4175BB1749E31FA591CCE0FF14D21098/",
+    "size_mb": 1.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3795061230.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3795545414",
+    "title": "Lily",
+    "icon": "https://images.steamusercontent.com/ugc/11182211684501306970/A7836FF7EA7687A2A7685F92EC3315000FA257C9/",
+    "size_mb": 2.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3795545414.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3796429186",
+    "title": "Wicked Law's Witch",
+    "icon": "https://images.steamusercontent.com/ugc/12298826441220106271/6C1D0EF72D4E0C400F5D1A4718072D2AE84B51F2/",
+    "size_mb": 36.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3796429186.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3796651641",
+    "title": "Aqua",
+    "icon": "https://images.steamusercontent.com/ugc/11735323092753461428/DC477298AE3E18381595260C3418CCFE4D7B03DA/",
+    "size_mb": 0.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3796651641.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3797301130",
+    "title": "2093",
+    "icon": "https://images.steamusercontent.com/ugc/15217453537939706791/F9214B1E5B7D38419A8F640D868AA0C171F241BC/",
+    "size_mb": 13.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3797301130.zip",
+    "cat": "Stages"
   },
   {
     "id": "3797369051",
     "title": "Castle Town",
     "icon": "https://images.steamusercontent.com/ugc/15515461099729320022/2BAD28A80FDE69723562D08C2BA5AFC7D72F7F34/",
     "size_mb": 0.7,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3797369051.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3797369051.zip",
+    "cat": "Stages"
   },
   {
     "id": "3797415260",
     "title": "Rals-Angel",
     "icon": "https://images.steamusercontent.com/ugc/9408512264553872527/C14F5F87CD5FDC6E154E9F0882DDB246CD769123/",
     "size_mb": 0.2,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3797415260.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3797415260.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3797479611",
+    "title": "pinball_template",
+    "icon": "https://images.steamusercontent.com/ugc/17274968046872624917/24B3B9094279638AC1DCC7A37A814FBB319E7B2D/",
+    "size_mb": 0.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3797479611.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3797992638",
+    "title": "Mae Borowski",
+    "icon": "https://images.steamusercontent.com/ugc/12055916984640446360/B8EBAC6FE1C44216873D5B5F80CB70694DAC52B0/",
+    "size_mb": 1.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3797992638.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3798084022",
+    "title": "Symbiote Buddy",
+    "icon": "https://images.steamusercontent.com/ugc/16972691764360813529/8BC0DD5695415BE2784DA436B3E7748249BCD0B2/",
+    "size_mb": 0.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3798084022.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3798395955",
+    "title": "The Cobalt",
+    "icon": "https://images.steamusercontent.com/ugc/15504031597623898435/DA19C1D99056945EF5E4E267433F09EB070F3C44/",
+    "size_mb": 126.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3798395955.zip",
+    "cat": "Stages"
   },
   {
     "id": "3798473418",
     "title": "Cross",
     "icon": "https://images.steamusercontent.com/ugc/15805530356107037774/DFF72FBD0FA2CBED69131DCF28615F87D7B79528/",
     "size_mb": 8.9,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3798473418.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3798473418.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3798929001",
+    "title": "Nature Scout",
+    "icon": "https://images.steamusercontent.com/ugc/13295634991667874743/BFAE2FCD969F06C6BF5BDF958F55CC436E761E28/",
+    "size_mb": 7.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3798929001.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3799002636",
+    "title": "Platformer",
+    "icon": "https://images.steamusercontent.com/ugc/12351087778980139304/8B06015B25EB5A311C641E5E30ECC34F835CBB73/",
+    "size_mb": 1.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3799002636.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3799390216",
+    "title": "Down Street",
+    "icon": "https://images.steamusercontent.com/ugc/11932103537663373904/ABD6D4C62210B9613CA4BA52BC6EC693EB341851/",
+    "size_mb": 1.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3799390216.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3799996614",
+    "title": "INK OCEAN",
+    "icon": "https://images.steamusercontent.com/ugc/15779887247521497472/7F1405125EE7811CF20A24C1F47B55F719496083/",
+    "size_mb": 35.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3799996614.zip",
+    "cat": "Stages"
   },
   {
     "id": "3800336921",
     "title": "Woody Tombstones",
     "icon": "https://images.steamusercontent.com/ugc/14799635258394770886/824E0955DEBF969E6045F39B2B860E6A1305B116/",
     "size_mb": 7.9,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3800336921.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3800336921.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3801334342",
+    "title": "Player (Block Tales)",
+    "icon": "https://images.steamusercontent.com/ugc/14336870006808821161/DF77A78754D22C3D954E02A7862B03BC3668FD14/",
+    "size_mb": 2.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3801334342.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3801817314",
+    "title": "Cursor",
+    "icon": "https://images.steamusercontent.com/ugc/17627956412695774328/67D70E40CF69E3D0706A7A9BE2B77CEC2FC4D6C3/",
+    "size_mb": 0.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3801817314.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3801925428",
+    "title": "Concrete scrape movement buddy",
+    "icon": "https://images.steamusercontent.com/ugc/13556253738278182373/71D09B72188853833A7EBB14CE208A6304DCDD35/",
+    "size_mb": 0.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3801925428.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3801931000",
+    "title": "(Walk only) Concrete slide Movement buddy",
+    "icon": "https://images.steamusercontent.com/ugc/11985052986884260441/945025CACDB514F35B78CFC65E210368ED241202/",
+    "size_mb": 0.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3801931000.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3803965805",
+    "title": "The Kid",
+    "icon": "https://images.steamusercontent.com/ugc/11717067436407011437/11771AB7F64114ED2BCA6774EC529F3E6C791490/",
+    "size_mb": 0.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3803965805.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3804080689",
+    "title": "Doom Guy(Rebalanced)",
+    "icon": "https://images.steamusercontent.com/ugc/16306141134970736590/04731A1C597F048B813CA2275D84E9811BF51EF1/",
+    "size_mb": 3.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3804080689.zip",
+    "cat": "Characters"
   },
   {
     "id": "3804604598",
     "title": "Purple Guy",
     "icon": "https://images.steamusercontent.com/ugc/9908491077569536931/812ADABBF033994E04B44CDF0585398794F48759/",
     "size_mb": 2.7,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3804604598.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3804604598.zip",
+    "cat": "Characters"
   },
   {
     "id": "3804604770",
     "title": "Fredbear's Family Diner",
     "icon": "https://images.steamusercontent.com/ugc/12620440440463397051/F0B2571B75CD712799603118A97B4FEF60A7CC29/",
     "size_mb": 5.3,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3804604770.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3804604770.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3805412405",
+    "title": "Heartless",
+    "icon": "https://images.steamusercontent.com/ugc/14223564811467626541/B3D8FAE285A489818713CD532C24FAEE3C1687BB/",
+    "size_mb": 0.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3805412405.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3805515893",
+    "title": "The Hotel",
+    "icon": "https://images.steamusercontent.com/ugc/14343377719417822815/6F802CE13AED150F4EE0F3D42E47305A901C9666/",
+    "size_mb": 8.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3805515893.zip",
+    "cat": "Stages"
   },
   {
     "id": "3806388638",
     "title": "Moonlit Gates DE (Idol Showdown)",
     "icon": "https://images.steamusercontent.com/ugc/11654897156678450372/199058E6B9CA1E9B943735EAC0B6D45FA4A32F45/",
     "size_mb": 18.9,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3806388638.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3806388638.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3806468578",
+    "title": "Wheat Field",
+    "icon": "https://images.steamusercontent.com/ugc/14210027201836789721/F3CA7261CD0D22DEE6F2CCAE24DF725FD966C3C3/",
+    "size_mb": 0.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3806468578.zip",
+    "cat": "Stages"
   },
   {
     "id": "3806508425",
     "title": "Starting House",
     "icon": "https://images.steamusercontent.com/ugc/14377698890711273609/9512BE727FF50FA9261AB4A338AA39697FE8D7BF/",
     "size_mb": 1.7,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3806508425.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3806508425.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3806540318",
+    "title": "Bubble",
+    "icon": "https://images.steamusercontent.com/ugc/17163385943820699248/5CB71D7007E91672B135BE31BBE9AA836816B46B/",
+    "size_mb": 0.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3806540318.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3806981319",
+    "title": "The Soul",
+    "icon": "https://images.steamusercontent.com/ugc/11949099665420200903/5E7280D863368914F56E66E24C9F62FAADF17C13/",
+    "size_mb": 0.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3806981319.zip",
+    "cat": "Other"
   },
   {
     "id": "3807161597",
     "title": "Kamurocho",
     "icon": "https://images.steamusercontent.com/ugc/12382396722307090894/12D5BE3CF97932382B478489953BEAC29FC82B51/",
     "size_mb": 12.7,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3807161597.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3807161597.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3807524753",
+    "title": "Bzzpy's Castle",
+    "icon": "https://images.steamusercontent.com/ugc/11440002264107138892/78A4805E2B0BDA1FD3FFE8C1DDE2202CB31A4ADE/",
+    "size_mb": 0.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3807524753.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3808029608",
+    "title": "Kuriboh",
+    "icon": "https://images.steamusercontent.com/ugc/13470833843204057401/AE6E4E66D3A9572574D35912254597EEF7B78EB9/",
+    "size_mb": 1.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3808029608.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3808121920",
+    "title": "Mario Map",
+    "icon": "https://images.steamusercontent.com/ugc/16124439880120885155/A83D75DE570FD16DE0FE5CFD17EEC016A9D5ED51/",
+    "size_mb": 2.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3808121920.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3808716147",
+    "title": "Stock Tug of War",
+    "icon": "https://images.steamusercontent.com/ugc/16440508027917202611/90E39547725B37838B370D7FEE19BB1E4039E432/",
+    "size_mb": 0.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3808716147.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3808772414",
+    "title": "MinMax",
+    "icon": "https://images.steamusercontent.com/ugc/15913479293756598418/63C4F03C32849D7F15EFE84E0F2533E2FD0EE2A5/",
+    "size_mb": 1.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3808772414.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3809354938",
+    "title": "Vibri",
+    "icon": "https://images.steamusercontent.com/ugc/16677600419864385708/FCC46C11DA749369B487F6457F8BB432C461BB14/",
+    "size_mb": 3.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3809354938.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3809389201",
+    "title": "Dai",
+    "icon": "https://images.steamusercontent.com/ugc/13641926987617960135/59A51B050560C5D22DC86B757DB467F86E0DD678/",
+    "size_mb": 1.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3809389201.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3809732828",
+    "title": "GutoTheDisaster",
+    "icon": "https://images.steamusercontent.com/ugc/16485744272577085348/15303F6D89851BABE95AFC4BA352AB7116FE708E/",
+    "size_mb": 1.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3809732828.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3810715241",
+    "title": "Vivivi",
+    "icon": "https://images.steamusercontent.com/ugc/18278429006593356666/CD15016649F18F8A091DD24E75158D499F9DC910/",
+    "size_mb": 0.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3810715241.zip",
+    "cat": "Characters"
   },
   {
     "id": "3810835522",
     "title": "Rainbow Dash",
     "icon": "https://images.steamusercontent.com/ugc/9486396115368267826/BCD81A4158C5290311AC1C637FA1BDD8EC079EFB/",
     "size_mb": 0.7,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3810835522.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3810835522.zip",
+    "cat": "Characters"
   },
   {
     "id": "3810972499",
     "title": "Mellow's Room",
     "icon": "https://images.steamusercontent.com/ugc/13161255022301172733/A7F9C396205947FF7DB78D48B99AA7AF43D6EA39/",
     "size_mb": 3.6,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3810972499.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3810972499.zip",
+    "cat": "Stages"
   },
   {
     "id": "3811142104",
     "title": "Megamix",
     "icon": "https://images.steamusercontent.com/ugc/9226047594988170553/0D482A6552FD327149BC48FEDF462A9186DA8FFC/",
     "size_mb": 1.9,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3811142104.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3811142104.zip",
+    "cat": "Characters"
   },
   {
     "id": "3811142421",
     "title": "Megamix Mania",
     "icon": "https://images.steamusercontent.com/ugc/11718250223592845440/2A61D24D7B31D38F20723CEF965DF30F3BC2A206/",
     "size_mb": 40.8,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3811142421.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3811142421.zip",
+    "cat": "Stages"
   },
   {
     "id": "3811467022",
     "title": "Rainbow Dash",
     "icon": "https://images.steamusercontent.com/ugc/17866820740941370575/C7FF5F69E409260537E5784597C8B69BE537384C/",
     "size_mb": 2.1,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3811467022.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3811467022.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3811468742",
+    "title": "Funko-fier",
+    "icon": "https://images.steamusercontent.com/ugc/12482240737697059963/C663C31C7626E00CFD698E5B8A3388110134A344/",
+    "size_mb": 0.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3811468742.zip",
+    "cat": "Other"
   },
   {
     "id": "3811470544",
     "title": "Cloudeseum",
     "icon": "https://images.steamusercontent.com/ugc/10528919470211258835/CBEB738E3F34CAD21CAA55819829508005D32437/",
     "size_mb": 11.0,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3811470544.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3811470544.zip",
+    "cat": "Stages"
   },
   {
     "id": "3811516409",
     "title": "In Memoriam",
     "icon": "https://images.steamusercontent.com/ugc/12290112869607694247/41B6C78A85DF27BA1E3248550E7EA3A522E95A48/",
     "size_mb": 0.2,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3811516409.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3811516409.zip",
+    "cat": "Other"
   },
   {
     "id": "3812309149",
     "title": "In Memorium",
     "icon": "https://images.steamusercontent.com/ugc/16508426306595946544/FA37E9423F1FE60E26818517E78EB00264A4759F/",
     "size_mb": 1.0,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3812309149.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3812309149.zip",
+    "cat": "Other"
   },
   {
     "id": "3812405684",
     "title": "Proto Man",
     "icon": "https://images.steamusercontent.com/ugc/17679808941157899952/E5DE47FDB326DBA4628BFDBAE821B7296B82337D/",
     "size_mb": 2.9,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3812405684.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3812405684.zip",
+    "cat": "Characters"
   },
   {
     "id": "3816085359",
     "title": "Sign Guy",
     "icon": "https://images.steamusercontent.com/ugc/11503626186892969296/81F9141C8CA8425297B39A9376A7C5C62BDF54F3/",
     "size_mb": 5.7,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3816085359.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3816085359.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3816605190",
+    "title": "Kaizo Knight",
+    "icon": "https://images.steamusercontent.com/ugc/11464693031162241977/07169703A4C037CD96A7603D0124E150D5ED4C27/",
+    "size_mb": 4.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3816605190.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3818233816",
+    "title": "Another Minecraft World.",
+    "icon": "https://images.steamusercontent.com/ugc/11948118336603245457/8F7432434A7F647B1257E2B4BD5E2A850CBFB762/",
+    "size_mb": 14.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3818233816.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3818322201",
+    "title": "Pink & Mew Mew",
+    "icon": "https://images.steamusercontent.com/ugc/15556429976879122401/91764C1BA8A6DA89AAF0D5F65FD29A8FD410EA44/",
+    "size_mb": 5.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3818322201.zip",
+    "cat": "Characters"
   },
   {
     "id": "3818485608",
     "title": "Flowery",
     "icon": "https://images.steamusercontent.com/ugc/10208077021830564238/301C225FF24BE213A461320E7D4AC46FB4D090F7/",
     "size_mb": 3.5,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3818485608.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3818485608.zip",
+    "cat": "Characters"
   },
   {
     "id": "3818744521",
     "title": "Malice",
     "icon": "https://images.steamusercontent.com/ugc/13857233938208825272/15BCF099CD06F754323650C407E1393FA8D089BE/",
     "size_mb": 3.1,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3818744521.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3818744521.zip",
+    "cat": "Characters"
   },
   {
     "id": "3818783352",
     "title": "Ralsei",
     "icon": "https://images.steamusercontent.com/ugc/15994091093141804788/96D78B9866C4D0991681E2510C7A034D13AC2E61/",
     "size_mb": 5.5,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3818783352.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3818783352.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3818830413",
+    "title": "man",
+    "icon": "https://images.steamusercontent.com/ugc/15578171677793974421/0B0C5C71CC3C9FD7E7B1408DCEB2333DF8A92B19/",
+    "size_mb": 16.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3818830413.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3818843619",
+    "title": "Randall the Cloud",
+    "icon": "https://images.steamusercontent.com/ugc/16654361844619354313/22A32CD1CB90358862EDCA5EEED992EF2EF3A798/",
+    "size_mb": 0.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3818843619.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3818893622",
+    "title": "Tralala",
+    "icon": "https://images.steamusercontent.com/ugc/12609813523196323963/2BF49C3ED55B5B2FF226EFDDF9167F0BE6D1ACB7/",
+    "size_mb": 0.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3818893622.zip",
+    "cat": "Other"
   },
   {
     "id": "3818933517",
     "title": "The Kid",
     "icon": "https://images.steamusercontent.com/ugc/10018744009729187165/6E7B43B3A8E8E60C488C0F3BFFEFA19EF8015002/",
     "size_mb": 0.8,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3818933517.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3818933517.zip",
+    "cat": "Characters"
   },
   {
     "id": "3819199044",
     "title": "Undyne's Alpine",
     "icon": "https://images.steamusercontent.com/ugc/12659474913105289982/B60D732152A887F8A40BA557C2E19A778E56606F/",
     "size_mb": 17.8,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3819199044.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3819199044.zip",
+    "cat": "Stages"
   },
   {
     "id": "3819199916",
     "title": "Undyne",
     "icon": "https://images.steamusercontent.com/ugc/16838001797136498364/8CF1D94C153388F7C3BF5CE8C818BB3BFFB98E4E/",
     "size_mb": 3.2,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3819199916.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3819199916.zip",
+    "cat": "Characters"
   },
   {
     "id": "3819499541",
     "title": "SSBU Camera Zooms",
     "icon": "https://images.steamusercontent.com/ugc/13999353611133654860/233D415BB06EFBF256ACE42A5A6BAF02A6582F0D/",
     "size_mb": 6.2,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3819499541.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3819499541.zip",
+    "cat": "Other"
   },
   {
     "id": "3819514783",
     "title": "Everything Has Impact Frames",
     "icon": "https://images.steamusercontent.com/ugc/16952962958760508134/B6633DE5E856D537851AB3C8996C247B7A3248CA/",
     "size_mb": 5.3,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3819514783.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3819514783.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3819801814",
+    "title": "Titan battle",
+    "icon": "https://images.steamusercontent.com/ugc/16215161746942991905/15C3C22516A4FAE3115C874B43875D858B74C22C/",
+    "size_mb": 9.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3819801814.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3819840278",
+    "title": "Spelunky Caves",
+    "icon": "https://images.steamusercontent.com/ugc/13871049881418003894/67D49C258F158388E76AD4140A8EAD00A78A6BB1/",
+    "size_mb": 19.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3819840278.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3819914849",
+    "title": "Dr. Calvin",
+    "icon": "https://images.steamusercontent.com/ugc/16284589590096062830/645091D2C4401449D378646960E6706C995CFCE2/",
+    "size_mb": 1.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3819914849.zip",
+    "cat": "Characters"
   },
   {
     "id": "3820459728",
     "title": "The Original Starwalker",
     "icon": "https://images.steamusercontent.com/ugc/13649038002826821323/02997E51FCBF3128808BE8D7257871055D6F10B7/",
     "size_mb": 1.7,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3820459728.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3820459728.zip",
+    "cat": "Characters"
   },
   {
     "id": "3820666081",
     "title": "Ryu",
     "icon": "https://images.steamusercontent.com/ugc/9734311262682707352/54C7B22027D3FF2322C75C91CD59EB476DEE9EB4/",
     "size_mb": 1.5,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3820666081.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3820666081.zip",
+    "cat": "Characters"
   },
   {
     "id": "3821123200",
     "title": "Mettaton",
     "icon": "https://images.steamusercontent.com/ugc/13624773192160036735/1CF64421FCBD327B16366A6433480A0B4668B63F/",
     "size_mb": 2.0,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3821123200.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3821123200.zip",
+    "cat": "Characters"
   },
   {
     "id": "3821563445",
     "title": "Mr. Ant Tenna",
     "icon": "https://images.steamusercontent.com/ugc/16153475498353826836/56D011D746801BFE6A4825774F031F8AA5FBBC18/",
     "size_mb": 9.1,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3821563445.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3821563445.zip",
+    "cat": "Characters"
   },
   {
     "id": "3822381760",
     "title": "Queen",
     "icon": "https://images.steamusercontent.com/ugc/12660616897238200476/56C59E3079AE51351D3D0FB35D19D09A52D2CCB3/",
     "size_mb": 2.8,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3822381760.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3822381760.zip",
+    "cat": "Characters"
   },
   {
     "id": "3822617487",
     "title": "Q",
     "icon": "https://images.steamusercontent.com/ugc/9646843011649978639/7A1C178D19BAA6100E0D4216365CB384B137FCB7/",
     "size_mb": 0.6,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3822617487.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3822617487.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3822754237",
+    "title": "Blupi Tech",
+    "icon": "https://images.steamusercontent.com/ugc/13345508494196807839/ADCF0E4D470491305288FDB1884C3B7983057448/",
+    "size_mb": 6.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3822754237.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3822975265",
+    "title": "Aegislash WIP",
+    "icon": "https://images.steamusercontent.com/ugc/18398389296853127285/4799761C88276DE127B81F811F214BFC59D0AA4C/",
+    "size_mb": 0.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3822975265.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3823143348",
+    "title": "SBAHJ thee stagge",
+    "icon": "https://images.steamusercontent.com/ugc/16213911835569655342/68CB30839DEB16E41AA916CBDC0FF66A4AE530A2/",
+    "size_mb": 9.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3823143348.zip",
+    "cat": "Stages"
   },
   {
     "id": "3823217649",
     "title": "Watercooler",
     "icon": "https://images.steamusercontent.com/ugc/9286634880242428327/6AC166FEE5E4BC0F5C0B198A3C289A76F1563C64/",
     "size_mb": 3.0,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3823217649.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3823217649.zip",
+    "cat": "Characters"
   },
   {
     "id": "3823764510",
     "title": "Ceroba Ketsukane",
     "icon": "https://images.steamusercontent.com/ugc/9437501778901676644/F6A16F0EF63885C9F3F34D702B997F4C29F49E60/",
     "size_mb": 2.4,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3823764510.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3823764510.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3823773211",
+    "title": "Trunks",
+    "icon": "https://images.steamusercontent.com/ugc/13294241825565357375/B3AFA796A1ADBB18C1A175AD53C942094AA800C1/",
+    "size_mb": 1.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3823773211.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3823776380",
+    "title": "Pudi",
+    "icon": "https://images.steamusercontent.com/ugc/14106681351970813381/1F4FB5ACC9FC43C49DE862531BDE08147926B184/",
+    "size_mb": 0.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3823776380.zip",
+    "cat": "Other"
   },
   {
     "id": "3824078682",
     "title": "Error!Sans",
     "icon": "https://images.steamusercontent.com/ugc/18045397835932469039/8CF02B776359A55738AEAEB3A78215AEBDD66349/",
     "size_mb": 1.5,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3824078682.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3824078682.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3824380167",
+    "title": "Cut Man's Stage",
+    "icon": "https://images.steamusercontent.com/ugc/13945370429120365575/8E480DD878F3D7E10A41DDCC9EC0B3600BC1D7BE/",
+    "size_mb": 14.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3824380167.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3824607103",
+    "title": "Sans",
+    "icon": "https://images.steamusercontent.com/ugc/12863819297825424150/B9D89CA128542AB3106FF12A2E651086CEAD106F/",
+    "size_mb": 3.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3824607103.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3824676291",
+    "title": "Roboty",
+    "icon": "https://images.steamusercontent.com/ugc/18326783716379976521/AC47029747E045EDC43BC3D2CFABE4C58A3D45B8/",
+    "size_mb": 0.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3824676291.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3824677350",
+    "title": "Roboty's waterfall",
+    "icon": "https://images.steamusercontent.com/ugc/9624264271134660467/F15BEA148EE5E43321D27D9225719F7BD549C54E/",
+    "size_mb": 6.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3824677350.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3824874136",
+    "title": "Big Baby Bowser",
+    "icon": "https://images.steamusercontent.com/ugc/13717948214045854694/28E1615692BA052B15497DB8783475285F13688A/",
+    "size_mb": 5.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3824874136.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3825161139",
+    "title": "Flowery arena",
+    "icon": "https://images.steamusercontent.com/ugc/10148384845678045310/7ADE046847112AF6E4710171893D91C6FDC98469/",
+    "size_mb": 4.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3825161139.zip",
+    "cat": "Stages"
   },
   {
     "id": "3825484759",
     "title": "Asgore Dreemurr",
     "icon": "https://images.steamusercontent.com/ugc/13273317845959850722/B01AC859ECD88A52480128C8618CF0246D0B961D/",
     "size_mb": 1.6,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3825484759.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3825484759.zip",
+    "cat": "Characters"
   },
   {
     "id": "3825652707",
     "title": "The Roaring Knight",
     "icon": "https://images.steamusercontent.com/ugc/14861806860531551284/8BB4D0A21E01FD9CCA6A773B78703557C3C2581F/",
     "size_mb": 7.2,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3825652707.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3825652707.zip",
+    "cat": "Characters"
   },
   {
     "id": "3825809648",
     "title": "Tree Fort",
     "icon": "https://images.steamusercontent.com/ugc/9728914425516059198/70F5CBFE8E6F1CA18B4E49D9B312D2EBC1E31C10/",
     "size_mb": 24.0,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3825809648.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3825809648.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3826531192",
+    "title": "Echo",
+    "icon": "https://images.steamusercontent.com/ugc/14153404481763766065/738A1F07B9F5EA75508A6F020B4719F9A3CD96E1/",
+    "size_mb": 5.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3826531192.zip",
+    "cat": "Characters"
   },
   {
     "id": "3826548361",
     "title": "Egg Room",
     "icon": "https://images.steamusercontent.com/ugc/9772626186653262251/84B1F96EC7B805182B019294BCCE47F38E024B1C/",
     "size_mb": 5.8,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3826548361.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3826548361.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3826835886",
+    "title": "Dee Bee Kaw",
+    "icon": "https://images.steamusercontent.com/ugc/13062460274624494338/F1D64E174C0277679D9A1E17004A58FA10B9323C/",
+    "size_mb": 2.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3826835886.zip",
+    "cat": "Characters"
   },
   {
     "id": "3827168259",
     "title": "The Dark Room - Deltarune",
     "icon": "https://images.steamusercontent.com/ugc/11200906252512491141/10F8B966C274FFF63490E9625F199A3731E350C8/",
     "size_mb": 0.1,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3827168259.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3827168259.zip",
+    "cat": "Stages"
   },
   {
     "id": "3827206045",
     "title": "Asriel Dreemurr",
     "icon": "https://images.steamusercontent.com/ugc/14626814890754573460/7D2A179BF026B50B53AA745377697EBEC3FE11C7/",
     "size_mb": 1.4,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3827206045.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3827206045.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3827320385",
+    "title": "Kito: Guardian of Prayer",
+    "icon": "https://images.steamusercontent.com/ugc/10986984827288017139/CA471E6143390300FBE33910008EF7B78C5440F1/",
+    "size_mb": 0.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3827320385.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3827328420",
+    "title": "SPOON",
+    "icon": "https://images.steamusercontent.com/ugc/9362594790618621463/E9722C651BD3C64D6B4F44FFC504B3471B7E31F8/",
+    "size_mb": 2.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3827328420.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3827404180",
+    "title": "Band Practice",
+    "icon": "https://images.steamusercontent.com/ugc/12598858876732523573/9100C97EF31192A9A8277E0868124BC873921F7E/",
+    "size_mb": 2.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3827404180.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3827542013",
+    "title": "Open Field",
+    "icon": "https://images.steamusercontent.com/ugc/16989278615919911439/06EF8FF61E1DCB02D042CC6297461493418C463E/",
+    "size_mb": 2.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3827542013.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3827699150",
+    "title": "Godzilla",
+    "icon": "https://images.steamusercontent.com/ugc/12466111516347046520/2D7581A4447539AC5AEE0F76C5A6871E13DE3185/",
+    "size_mb": 0.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3827699150.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3827862310",
+    "title": "Legacy Shy Guy",
+    "icon": "https://images.steamusercontent.com/ugc/9679546659127139443/A89A17594D8130F3158D4D7E548464A9F526ADEB/",
+    "size_mb": 1.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3827862310.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3827868663",
+    "title": "The Pig",
+    "icon": "https://images.steamusercontent.com/ugc/15071737822480614454/A3031B8C739F50AEC87A5A7A9CEC6AB37A5B30A6/",
+    "size_mb": 1.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3827868663.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3827868987",
+    "title": "Gideon Meat Plant",
+    "icon": "https://images.steamusercontent.com/ugc/11915546456138836170/75BC2D87A2106E8DCACB3F5ACCE95BBA8E103DF2/",
+    "size_mb": 1.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3827868987.zip",
+    "cat": "Stages"
   },
   {
     "id": "3827884151",
     "title": "Aqua",
     "icon": "https://images.steamusercontent.com/ugc/18061681858213342757/C80C9B742630CF2F9239382618A8E4C8FB1F3597/",
     "size_mb": 2.1,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3827884151.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3827884151.zip",
+    "cat": "Characters"
   },
   {
     "id": "3828099064",
     "title": "The Dark Sanctuary",
     "icon": "https://images.steamusercontent.com/ugc/13281250040067952740/6D17C4F49A934E73651D8B98D595C1BF2221CB15/",
     "size_mb": 33.6,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3828099064.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3828099064.zip",
+    "cat": "Stages"
   },
   {
     "id": "3828422172",
     "title": "Cuptain",
     "icon": "https://images.steamusercontent.com/ugc/10259986893855757660/4C5046DE635D0468666945C06A5819C2799C8AB0/",
     "size_mb": 0.1,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3828422172.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3828422172.zip",
+    "cat": "Other"
   },
   {
     "id": "3828686044",
     "title": "Ornamental Plains",
     "icon": "https://images.steamusercontent.com/ugc/15604516896872721910/3FD3D7A9AE3251505A1FA5A52FBC3E54F951BF80/",
     "size_mb": 11.2,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3828686044.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3828686044.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3829073311",
+    "title": "Spoken For",
+    "icon": "https://images.steamusercontent.com/ugc/12408739127758835311/E3BA0C212C99BA35378EBB051D60A1DCB5C256ED/",
+    "size_mb": 21.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3829073311.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3829289999",
+    "title": "Practice Field",
+    "icon": "https://images.steamusercontent.com/ugc/15702104536209373495/320636D3CD5CE6DB18AB4B4CC9BD883A59BDB475/",
+    "size_mb": 5.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3829289999.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3830331225",
+    "title": "Strawy",
+    "icon": "https://images.steamusercontent.com/ugc/13086477271952438736/FB2869AC98459F0F3A477C1BC7036D21AD428566/",
+    "size_mb": 6.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3830331225.zip",
+    "cat": "Characters"
   },
   {
     "id": "3830456137",
     "title": "Mementos",
     "icon": "https://images.steamusercontent.com/ugc/9704243219136805470/85E4F22EDA731A0B1585E8ADCA4B58D695C35FE5/",
     "size_mb": 18.2,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3830456137.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3830456137.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3830833750",
+    "title": "Inconspiquous Foxy Plush",
+    "icon": "https://images.steamusercontent.com/ugc/14473444193801146276/1D5DF1A66902E8856E040CBDBB309ACDE34501A3/",
+    "size_mb": 0.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3830833750.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3831116968",
+    "title": "Spooky Stage",
+    "icon": "https://images.steamusercontent.com/ugc/13410007159491592414/6C63C4BDDCE69967C5E823E93B05EA7049F256FE/",
+    "size_mb": 6.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3831116968.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3831219750",
+    "title": "Shopkeeper Dove",
+    "icon": "https://images.steamusercontent.com/ugc/16936402038560272373/43F27441510D0311D48228DBBD668C75841C784E/",
+    "size_mb": 0.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3831219750.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3831244267",
+    "title": "Kuuro",
+    "icon": "https://images.steamusercontent.com/ugc/14183629263475672540/A5F24387BACB377B422274B94D4381EB0399F31F/",
+    "size_mb": 1.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3831244267.zip",
+    "cat": "Characters"
   },
   {
     "id": "3831311946",
     "title": "Sonic.EXE",
     "icon": "https://images.steamusercontent.com/ugc/12320409388735677814/EF4664E6F8498C62CF7F1A09CEBC59CD7EB6B7B9/",
     "size_mb": 2.8,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3831311946.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3831311946.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3831330875",
+    "title": "Haunted Dance",
+    "icon": "https://images.steamusercontent.com/ugc/13254931700699434258/83C1DFDEB4AFD1D249E615BABC1E968C1F0A9DCF/",
+    "size_mb": 3.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3831330875.zip",
+    "cat": "Stages"
   },
   {
     "id": "3831691374",
     "title": "Bagge Farmhouse",
     "icon": "https://images.steamusercontent.com/ugc/10094771747339569216/8EBA9858CFB0C6470D633B5C137398C539A25302/",
     "size_mb": 23.9,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3831691374.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3831691374.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3832034463",
+    "title": "Claire De Soleil",
+    "icon": "https://images.steamusercontent.com/ugc/9542204838894072175/A818C9E1594AF36EBE9FC936D9D9E0CB8CCD7428/",
+    "size_mb": 16.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3832034463.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3832124352",
+    "title": "Pink",
+    "icon": "https://images.steamusercontent.com/ugc/13828473144925430579/91F420F82635F4D701E5C6420261F4E0E2CB5113/",
+    "size_mb": 2.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3832124352.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3832212326",
+    "title": "Sophia's Phone",
+    "icon": "https://images.steamusercontent.com/ugc/11169016779080703805/32324CB8DB8422479C49E480C8B99A0C6717FA19/",
+    "size_mb": 19.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3832212326.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3832271887",
+    "title": "The Last Corridor",
+    "icon": "https://images.steamusercontent.com/ugc/11517955353997114901/1A93B491CC7B7504BA6ED046E3A583586265B9BF/",
+    "size_mb": 22.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3832271887.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3833369369",
+    "title": "Light World Pink",
+    "icon": "https://images.steamusercontent.com/ugc/9307061327779156765/F99BEA95C069B43461CC2671BE3526016D1C6D1F/",
+    "size_mb": 0.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3833369369.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3834324476",
+    "title": "The Archives",
+    "icon": "https://images.steamusercontent.com/ugc/13279654897019184166/5B05F7E6936F9F0DA21D1DEDAB46E5E5F774AF2C/",
+    "size_mb": 1.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3834324476.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3835195977",
+    "title": "Bass",
+    "icon": "https://images.steamusercontent.com/ugc/15747663756534176301/BCC1901E0E90E06D101B2D9DF6A362C4326348A2/",
+    "size_mb": 0.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3835195977.zip",
+    "cat": "Characters"
   },
   {
     "id": "3835460410",
     "title": "Hornet",
     "icon": "https://images.steamusercontent.com/ugc/15967036276252464056/3CBCE26A5B804CE3450E3E243578F25B9CF7A7D5/",
     "size_mb": 2.1,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3835460410.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3835460410.zip",
+    "cat": "Characters"
   },
   {
     "id": "3835460678",
     "title": "The Marrow",
     "icon": "https://images.steamusercontent.com/ugc/10934233180260659527/63C6CD36C34AD7F8FCE04CFDEB6684A01554A4A6/",
     "size_mb": 5.1,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3835460678.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3835460678.zip",
+    "cat": "Stages"
   },
   {
     "id": "3835470832",
     "title": "Lace",
     "icon": "https://images.steamusercontent.com/ugc/17433283164532402041/766DD7A7FC6E68DC08B27BB29E06961A0BC467A2/",
     "size_mb": 4.0,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3835470832.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3835470832.zip",
+    "cat": "Characters"
   },
   {
     "id": "3835473844",
     "title": "Cradle Garden",
     "icon": "https://images.steamusercontent.com/ugc/11568611979528760145/6DA61B2D4A39A9CBCD613D460BFD6FF0AEECA30D/",
     "size_mb": 3.6,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3835473844.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3835473844.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3835704130",
+    "title": "the burgers awesome moving stage",
+    "icon": "https://images.steamusercontent.com/ugc/14086334977787963262/977DD8627E804C4D449F56886AE91CFB302488F0/",
+    "size_mb": 2.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3835704130.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3836308302",
+    "title": "The Top of Tartarus",
+    "icon": "https://images.steamusercontent.com/ugc/13621649701436454009/FFF172E68CE393886DAEE488C6E3B078DA0CC763/",
+    "size_mb": 7.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3836308302.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3837036944",
+    "title": "Deku",
+    "icon": "https://images.steamusercontent.com/ugc/17394419924103771693/0EC6FFE6569DCB251558817C83584DF2F432DEBC/",
+    "size_mb": 0.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3837036944.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3837334669",
+    "title": "Sisyphus Prime",
+    "icon": "https://images.steamusercontent.com/ugc/13659736322519161683/66871DC5AA3014C58528476F5DB6DB00D67CF0D2/",
+    "size_mb": 6.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3837334669.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3837964486",
+    "title": "Manhack",
+    "icon": "https://images.steamusercontent.com/ugc/10662795096102856773/48C68DC42FD28065DBBEC0BBDA274903F8E24897/",
+    "size_mb": 0.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3837964486.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3838314367",
+    "title": "Bridge",
+    "icon": "https://images.steamusercontent.com/ugc/9341177011556186534/23D0ED92B1FE9051272DE2DC8692C226F8BCCFAE/",
+    "size_mb": 4.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3838314367.zip",
+    "cat": "Stages"
   },
   {
     "id": "3838438670",
     "title": "Mega Man NES",
     "icon": "https://images.steamusercontent.com/ugc/12516877575439156012/155AC14333E036E8BC1B81A06B8149A54234D25A/",
     "size_mb": 0.3,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3838438670.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3838438670.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3839741841",
+    "title": "John Doe",
+    "icon": "https://images.steamusercontent.com/ugc/13403639298694445685/752C71281CBC7E66ECD9D089431584B7623C4C0A/",
+    "size_mb": 1.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3839741841.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3839769337",
+    "title": "Rollermine",
+    "icon": "https://images.steamusercontent.com/ugc/10975182466756616622/D5E7213DA5B28F55C634C2A7DDA70953D2E9C809/",
+    "size_mb": 0.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3839769337.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3839838622",
+    "title": "Hyper-Fight Zone",
+    "icon": "https://images.steamusercontent.com/ugc/15705592888226839226/6C23AC01C1683B07404B507506BD761B54FDD19C/",
+    "size_mb": 7.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3839838622.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3840399781",
+    "title": "Ireland - Crazy Cattle 3D",
+    "icon": "https://images.steamusercontent.com/ugc/10155736310269585262/D6B33EFDE6308443C324BDE341099E053A6FE5D5/",
+    "size_mb": 3.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3840399781.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3840636242",
+    "title": "Mr. Noodle",
+    "icon": "https://images.steamusercontent.com/ugc/10295125013182707307/C6A2BBB4B3CD1B623E116819B8E52D8293F7370C/",
+    "size_mb": 0.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3840636242.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3840665392",
+    "title": "WX",
+    "icon": "https://images.steamusercontent.com/ugc/17787793337058163836/F8C52B596E51F53CB95E55047AC086CB51419018/",
+    "size_mb": 8.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3840665392.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3840666637",
+    "title": "Puddi",
+    "icon": "https://images.steamusercontent.com/ugc/14492260686406708539/8F22C0F84BD61E19D6ED8D2C76ACAE11E284698F/",
+    "size_mb": 2.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3840666637.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3841273583",
+    "title": "Via",
+    "icon": "https://images.steamusercontent.com/ugc/13577417202551086606/AC1D6F87133BF40B0BF20CC60213BD8D2F3B1CA0/",
+    "size_mb": 0.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3841273583.zip",
+    "cat": "Characters"
   },
   {
     "id": "3841580879",
     "title": "The Infinite",
     "icon": "https://images.steamusercontent.com/ugc/14012491990348911009/89D021979D4FD67DE176DE663575FD68190DF065/",
     "size_mb": 10.4,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3841580879.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3841580879.zip",
+    "cat": "Stages"
   },
   {
     "id": "3841823976",
     "title": "Mellow",
     "icon": "https://images.steamusercontent.com/ugc/13556427665241805528/352BF52446FF4541DB636C25DB882625BE32A70D/",
     "size_mb": 1.0,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3841823976.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3841823976.zip",
+    "cat": "Characters"
   },
   {
     "id": "3842207858",
     "title": "Mesagoza",
     "icon": "https://images.steamusercontent.com/ugc/16025827959923526672/A2AD5E4EFED85551317F57B77DA357BC022AA646/",
     "size_mb": 36.2,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3842207858.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3842207858.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3842270489",
+    "title": "alien hominid wip",
+    "icon": "https://images.steamusercontent.com/ugc/16879952652936470253/FB8032251EDE394C2EA97777C4BBB1D147C6E81A/",
+    "size_mb": 0.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3842270489.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3842282028",
+    "title": "The Honored One",
+    "icon": "https://images.steamusercontent.com/ugc/15840825234125424496/9581D3C49F0F00FB91E2BA746C662FDB2A641346/",
+    "size_mb": 0.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3842282028.zip",
+    "cat": "Characters"
   },
   {
     "id": "3842699825",
     "title": "The Doodle Sphere",
     "icon": "https://images.steamusercontent.com/ugc/10221224329171888264/0624D1DF14E5A53EEE963B75B553EE2E736B530F/",
     "size_mb": 15.4,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3842699825.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3842699825.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3842736050",
+    "title": "shasha the hog stage",
+    "icon": "https://images.steamusercontent.com/ugc/14182459047086247412/B3B151D6AED15C4302C5CEDA001879A3E32ECF1C/",
+    "size_mb": 5.6,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3842736050.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3842899204",
+    "title": "NinjaKirby",
+    "icon": "https://images.steamusercontent.com/ugc/10600920510984542511/F563DC66953E5ADA37CA16DAD9C16FE76A40C892/",
+    "size_mb": 0.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3842899204.zip",
+    "cat": "Characters"
   },
   {
     "id": "3843085397",
     "title": "Painwheel",
     "icon": "https://images.steamusercontent.com/ugc/13305016502672420279/02F007FE7F4820514E97932EBCA3A0421918B3CE/",
     "size_mb": 5.1,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843085397.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843085397.zip",
+    "cat": "Characters"
   },
   {
     "id": "3843292739",
     "title": "Yellow",
     "icon": "https://images.steamusercontent.com/ugc/13946330218041383484/0A8555E7C45A986EE1CCAAF3920812A902175CC1/",
     "size_mb": 2.6,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843292739.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843292739.zip",
+    "cat": "Characters"
   },
   {
     "id": "3843492476",
     "title": "Tohru Adachi",
     "icon": "https://images.steamusercontent.com/ugc/14900735413303027349/9ED03FE5B7C862F4A7025C441CF27A6C7A2C2E7F/",
     "size_mb": 4.5,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843492476.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843492476.zip",
+    "cat": "Characters"
   },
   {
     "id": "3843635397",
     "title": "Kai",
     "icon": "https://images.steamusercontent.com/ugc/14449639890664206968/EE7393AF2D65D300094A87075373CE2E82217B44/",
     "size_mb": 7.6,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843635397.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843635397.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3843647862",
+    "title": "Milla",
+    "icon": "https://images.steamusercontent.com/ugc/15665278564692399508/23CCCE2A0D1B4999239D36C89D6860869C792DAF/",
+    "size_mb": 2.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843647862.zip",
+    "cat": "Characters"
   },
   {
     "id": "3843669777",
     "title": "Starman",
     "icon": "https://images.steamusercontent.com/ugc/10967585248594754747/C17B0B46CB7E52A95CA17042555FF6A1D8F69A32/",
     "size_mb": 1.9,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843669777.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843669777.zip",
+    "cat": "Characters"
   },
   {
     "id": "3843673161",
     "title": "Nemona",
     "icon": "https://images.steamusercontent.com/ugc/9267088955819204576/1EF8DFBFC90AB206F4A1CB3D2DFDCB48B7BFFB34/",
     "size_mb": 3.8,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843673161.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843673161.zip",
+    "cat": "Characters"
   },
   {
     "id": "3843673244",
     "title": "Cagliastra",
     "icon": "https://images.steamusercontent.com/ugc/14872723571456940921/25120062A59B7191A4A2B784DC4DA6134742CB3A/",
     "size_mb": 3.4,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843673244.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843673244.zip",
+    "cat": "Characters"
   },
   {
     "id": "3843675134",
     "title": "Asfini Mansion",
     "icon": "https://images.steamusercontent.com/ugc/15860424892956459180/FF19BA7C19AFEB942E3AB6DD67433D8384C7F7E1/",
     "size_mb": 1.2,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843675134.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843675134.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3843678468",
+    "title": "Smokeshade Shelter",
+    "icon": "https://images.steamusercontent.com/ugc/15988025057995924737/36400809F98E27B63918980F4708829F9826CA98/",
+    "size_mb": 7.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843678468.zip",
+    "cat": "Stages"
   },
   {
     "id": "3843678970",
     "title": "Zenith",
     "icon": "https://images.steamusercontent.com/ugc/11465343491034267898/F048CC8289DC2B607C0CB6F929684BB3348F21AF/",
     "size_mb": 2.9,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843678970.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843678970.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3843709142",
+    "title": "Brook",
+    "icon": "https://images.steamusercontent.com/ugc/17199600659497283661/414857C13D705A633FEAFB045EAA0EA38E7D45A8/",
+    "size_mb": 2.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843709142.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3843709258",
+    "title": "Rise Kujikawa",
+    "icon": "https://images.steamusercontent.com/ugc/16518779207791809218/15036F47932E2DEAA65044F4BCB870F11ECEC090/",
+    "size_mb": 1.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843709258.zip",
+    "cat": "Characters"
   },
   {
     "id": "3843714411",
     "title": "Asher",
     "icon": "https://images.steamusercontent.com/ugc/16909773266726458350/BE91084999AD5AA01E50349554385C8118605C1D/",
     "size_mb": 3.4,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843714411.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843714411.zip",
+    "cat": "Characters"
   },
   {
     "id": "3843715452",
     "title": "Central Alcrest",
     "icon": "https://images.steamusercontent.com/ugc/12113505922867262626/7A1644833EBC4EF14F1DC5E1FB6EE170B73B543C/",
     "size_mb": 53.4,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843715452.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843715452.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3843725131",
+    "title": "Doorway to Nowhere",
+    "icon": "https://images.steamusercontent.com/ugc/17685861469593890866/55597180909159F9B5B2D58518116A3D3C643464/",
+    "size_mb": 10.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843725131.zip",
+    "cat": "Stages"
   },
   {
     "id": "3843726590",
     "title": "Ouro Kronii",
     "icon": "https://images.steamusercontent.com/ugc/13497372755297258737/F5917BACA851501006C342F05EAE740974A4E3E7/",
     "size_mb": 2.4,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843726590.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843726590.zip",
+    "cat": "Characters"
   },
   {
     "id": "3843770554",
     "title": "Avalyn Fist",
     "icon": "https://images.steamusercontent.com/ugc/9854110765744278320/BC824A267A5EF0E0DB2A6DB027F724BDB779A8CF/",
     "size_mb": 4.0,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843770554.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843770554.zip",
+    "cat": "Characters"
   },
   {
     "id": "3843771467",
     "title": "La'Mai",
     "icon": "https://images.steamusercontent.com/ugc/15562036663261104130/E2CC232B7245F0C0EED63AC093B7017A2F103526/",
     "size_mb": 8.2,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843771467.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843771467.zip",
+    "cat": "Characters"
   },
   {
     "id": "3843801913",
     "title": "V1",
     "icon": "https://images.steamusercontent.com/ugc/11144001617226839637/253019D8C4467DD37D1714D85FCF04A7439F5D78/",
     "size_mb": 29.8,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843801913.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843801913.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3843830625",
+    "title": "Alex",
+    "icon": "https://images.steamusercontent.com/ugc/10273900237602531453/6C4A7604E587C989193F42D71E4DAB2524BC2C0E/",
+    "size_mb": 5.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3843830625.zip",
+    "cat": "Characters"
   },
   {
     "id": "3844173239",
     "title": "Midi",
     "icon": "https://images.steamusercontent.com/ugc/17065690170965134376/5E03C1B6F51656D84974A76CB8AF7CFF3A9FE0FA/",
     "size_mb": 2.3,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3844173239.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3844173239.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3844619327",
+    "title": "Las Noches",
+    "icon": "https://images.steamusercontent.com/ugc/17566729213229630000/FA7EDA59BA6DBDDDCED07C43DB270C2C031C2647/",
+    "size_mb": 12.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3844619327.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3844865997",
+    "title": "necromancer",
+    "icon": "https://images.steamusercontent.com/ugc/13161589250460042672/01FBDAD136EE181ED94CFC2FC505EC2E83A2CFCA/",
+    "size_mb": 0.7,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3844865997.zip",
+    "cat": "Characters"
   },
   {
     "id": "3845040802",
     "title": "Desert Board",
     "icon": "https://images.steamusercontent.com/ugc/16940003654812154799/E60E9EDA839C3F27173F190D876B55E7172B625F/",
     "size_mb": 4.9,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3845040802.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3845040802.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3845091639",
+    "title": "Cursed Cavern",
+    "icon": "https://images.steamusercontent.com/ugc/16359087725268929437/6E177688D4444D257A49532865A798436FF810C2/",
+    "size_mb": 11.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3845091639.zip",
+    "cat": "Stages"
   },
   {
     "id": "3845144926",
     "title": "VHS Paradise",
     "icon": "https://images.steamusercontent.com/ugc/12487838050500841509/1A6ABF9B42FA705D6A4EF471DD472DE513A04A99/",
     "size_mb": 14.2,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3845144926.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3845144926.zip",
+    "cat": "Stages"
   },
   {
     "id": "3845585847",
     "title": "Jacket",
     "icon": "https://images.steamusercontent.com/ugc/11510349275733632856/F99F8C2231D57BA05D55BEA06064A1B2070BF642/",
     "size_mb": 7.0,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3845585847.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3845585847.zip",
+    "cat": "Characters"
   },
   {
     "id": "3845923768",
     "title": "The Garden",
     "icon": "https://images.steamusercontent.com/ugc/13671694233485693814/F91C39532926655081BBECD86FF45BC9F5ACA8B6/",
     "size_mb": 15.4,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3845923768.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3845923768.zip",
+    "cat": "Stages"
   },
   {
     "id": "3846829215",
     "title": "Snoopy And Woodstock",
     "icon": "https://images.steamusercontent.com/ugc/12534140406902011609/6700A5A65A83C6F3DF31F6F0A60776DD338BC681/",
     "size_mb": 0.8,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3846829215.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3846829215.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3846991426",
+    "title": "Robot Stop - V1 Music Override Series",
+    "icon": "https://images.steamusercontent.com/ugc/17591474578412919164/A9A6473E11053E7A05D41B4048FD8E685EFE1D0B/",
+    "size_mb": 3.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3846991426.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3847029413",
+    "title": "Ephemeris",
+    "icon": "https://images.steamusercontent.com/ugc/12843807118174805572/95441FF3A8A9DC7AEB450652300E0E779B685329/",
+    "size_mb": 14.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3847029413.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3847045413",
+    "title": "Mickey Mouse",
+    "icon": "https://images.steamusercontent.com/ugc/14804416269651175723/B3BB9C3D664969F86FF79C52BFF3A859186EFF99/",
+    "size_mb": 0.3,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3847045413.zip",
+    "cat": "Characters"
   },
   {
     "id": "3847146377",
     "title": "Mr. Dinkles",
     "icon": "https://images.steamusercontent.com/ugc/11933623062704645381/FA66F73DF2744F0E65C534A86C6D035A83C9126F/",
     "size_mb": 2.1,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3847146377.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3847146377.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3847501439",
+    "title": "tutorial",
+    "icon": "https://images.steamusercontent.com/ugc/17520370386968275527/2E5B13C287614A5ACBFE661AB1ACF39A8E524559/",
+    "size_mb": 0.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3847501439.zip",
+    "cat": "Stages"
   },
   {
     "id": "3848967020",
     "title": "Metro Line",
     "icon": "https://images.steamusercontent.com/ugc/11826567744966739553/54A90A7AC677FD0DCDE460C5FAB179CC0381181C/",
     "size_mb": 52.1,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3848967020.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3848967020.zip",
+    "cat": "Stages"
   },
   {
     "id": "3849096039",
     "title": "Mapleshade",
     "icon": "https://images.steamusercontent.com/ugc/11761086894741800543/A6E7AEC7BC7670B1E28CCE55E35CF3DDAEBA3D65/",
     "size_mb": 1.6,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3849096039.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3849096039.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3849096647",
+    "title": "The Dark Forest",
+    "icon": "https://images.steamusercontent.com/ugc/18125373044981244804/29821946D98197F54C0EEC623587276735B87FEA/",
+    "size_mb": 8.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3849096647.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3849298271",
+    "title": "Christmas Buddy",
+    "icon": "https://images.steamusercontent.com/ugc/16898415316744156633/B195C6921D681C76B1F646D1AC2DF13AC419AC27/",
+    "size_mb": 6.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3849298271.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3849384988",
+    "title": "Gaylord",
+    "icon": "https://images.steamusercontent.com/ugc/16759595531973934914/7624E4F73AD31513DEC96CF9FF9099D499A879ED/",
+    "size_mb": 6.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3849384988.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3849385628",
+    "title": "Cliffside Dojo",
+    "icon": "https://images.steamusercontent.com/ugc/12027479357249308110/6C8A0A0518DB6F24DD9753176378AF25DFD4C8E9/",
+    "size_mb": 9.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3849385628.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3849386508",
+    "title": "Duke Premier (Assist)",
+    "icon": "https://images.steamusercontent.com/ugc/11238953927203047277/A6D89815594E6849DB3071F34899B6A1A3245E94/",
+    "size_mb": 0.2,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3849386508.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3849899395",
+    "title": "Alter Bell Town",
+    "icon": "https://images.steamusercontent.com/ugc/17906157593014531320/7E0AB8F8CB8F62A44DF58EA1E151B3E841B6B370/",
+    "size_mb": 3.8,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3849899395.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3850429950",
+    "title": "Stooge Mac Bank",
+    "icon": "https://images.steamusercontent.com/ugc/13899014902861141604/A9EA5ED39A6DB4F1D938762FDCB7F91840C6D9CD/",
+    "size_mb": 51.9,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3850429950.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3851847429",
+    "title": "SL.EXE TERRITORY",
+    "icon": "https://images.steamusercontent.com/ugc/16054075267265477747/6181AE99CB4B635E2F14DB98434DD711F32C9CA2/",
+    "size_mb": 9.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3851847429.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3852947310",
+    "title": "Castle Halls",
+    "icon": "https://images.steamusercontent.com/ugc/10835086037744536586/8BDA911D89FE578E8C4774C1D831F766E4BD7E28/",
+    "size_mb": 10.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3852947310.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3852975266",
+    "title": "Puro's Library",
+    "icon": "https://images.steamusercontent.com/ugc/9952970562686415904/E774F87F3FA3646FA24EBA20E9688E87EFC9336C/",
+    "size_mb": 2.4,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3852975266.zip",
+    "cat": "Stages"
   },
   {
     "id": "3853667506",
     "title": "Rainbow Trout",
     "icon": "https://images.steamusercontent.com/ugc/12426160731126989936/240E40CA0A391F59EC43DE6AE678370FF57B38FA/",
     "size_mb": 0.8,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3853667506.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3853667506.zip",
+    "cat": "Characters"
   },
   {
     "id": "3853668007",
     "title": "Betty Lake",
     "icon": "https://images.steamusercontent.com/ugc/17825857590015984292/2FD880DD606A73B81A517E465D394985E5ADB204/",
     "size_mb": 3.6,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3853668007.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3853668007.zip",
+    "cat": "Stages"
   },
   {
     "id": "3854050867",
     "title": "GIRL HELL 1999 - V1 MOS",
     "icon": "https://images.steamusercontent.com/ugc/14189285987779496407/1EE4146C1891C6F82CEF9045E7187CD8FBBE83A4/",
     "size_mb": 2.7,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3854050867.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3854050867.zip",
+    "cat": "Other"
   },
   {
     "id": "3854672663",
     "title": "Atzu",
     "icon": "https://images.steamusercontent.com/ugc/17547899339858261908/A68AEBBEC524AA7B7715AE46CE4FD822F4BFD235/",
     "size_mb": 0.1,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3854672663.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3854672663.zip",
+    "cat": "Other"
   },
   {
     "id": "3854714641",
     "title": "Outside the Tower",
     "icon": "https://images.steamusercontent.com/ugc/14162160092578578606/B406ADA2CDA4FD50CA1402E80FA31508EB9C1C71/",
     "size_mb": 2.4,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3854714641.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3854714641.zip",
+    "cat": "Stages"
   },
   {
     "id": "3855246497",
     "title": "Potter",
     "icon": "https://images.steamusercontent.com/ugc/11513705252178478342/78EDED955CF1F9E19D3232006F4D696540122733/",
     "size_mb": 0.7,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3855246497.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3855246497.zip",
+    "cat": "Characters"
   },
   {
     "id": "3855391275",
     "title": "Cartman",
     "icon": "https://images.steamusercontent.com/ugc/15598611891136227686/0F94254DC78ADFC4FA3B3C421C9C7BEC8AC2F7E5/",
     "size_mb": 5.2,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3855391275.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3855391275.zip",
+    "cat": "Characters"
   },
   {
     "id": "3855832327",
     "title": "Nowhere",
     "icon": "https://images.steamusercontent.com/ugc/12000525899075417489/1CE42B66D305DAC942676EC5B6411E13B09CE02E/",
     "size_mb": 2.4,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3855832327.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3855832327.zip",
+    "cat": "Stages"
   },
   {
     "id": "3856172664",
     "title": "Pinkwood Forest",
     "icon": "https://images.steamusercontent.com/ugc/11424457344937459460/BFF1E40FA1F6927AC3338E8FC2527D07ECE26A0C/",
     "size_mb": 19.3,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3856172664.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3856172664.zip",
+    "cat": "Stages"
   },
   {
     "id": "3856233424",
     "title": "Birthday Fields",
     "icon": "https://images.steamusercontent.com/ugc/12626978023418023543/D878B0B63921E7356F9A0B59201718AD07C85AE7/",
     "size_mb": 19.2,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3856233424.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3856233424.zip",
+    "cat": "Stages"
   },
   {
     "id": "3856588103",
     "title": "Mario Clash Stage",
     "icon": "https://images.steamusercontent.com/ugc/13953094900418605634/BA3E05316EBBF73BA50D1CD731F61CE760E8F7AA/",
     "size_mb": 22.0,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3856588103.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3856588103.zip",
+    "cat": "Stages"
   },
   {
     "id": "3856588438",
     "title": "Mr Virtual",
     "icon": "https://images.steamusercontent.com/ugc/12502975594831524094/24C7E56B160B554694EFCBB07D70851A760547B0/",
     "size_mb": 7.3,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3856588438.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3856588438.zip",
+    "cat": "Characters"
   },
   {
     "id": "3857162988",
     "title": "The Magical Croissant",
     "icon": "https://images.steamusercontent.com/ugc/11206470644361410730/2DBA782C4B3B411EDC471F6395C174CE7600D645/",
     "size_mb": 0.1,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3857162988.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3857162988.zip",
+    "cat": "Other"
   },
   {
     "id": "3857973520",
     "title": "Raphael",
-    "icon": "https://images.steamusercontent.com/ugc/14031228999756668567/D27AF02BEF9A4EE8851CAE3085354C7EB686218B/",
+    "icon": "https://images.steamusercontent.com/ugc/14749752922555394282/83FC343848F17A264FA58C49EFABF7D61D909957/",
     "size_mb": 1.8,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3857973520.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3857973520.zip",
+    "cat": "Characters"
   },
   {
     "id": "3858065072",
     "title": "Rigby",
     "icon": "https://images.steamusercontent.com/ugc/10608954062065210295/B5679D466E1091624B51F0C44D987AEB33A922F2/",
     "size_mb": 0.1,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3858065072.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3858065072.zip",
+    "cat": "Other"
   },
   {
     "id": "3858080346",
     "title": "Treasure Candles",
     "icon": "https://images.steamusercontent.com/ugc/9236473588252808252/0B7314C4FFD5A0BAD5C2120A776744200067558E/",
     "size_mb": 0.3,
-    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3858080346.zip"
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3858080346.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3858664703",
+    "title": "Toji Fushiguro（Possessed）",
+    "icon": "https://images.steamusercontent.com/ugc/10724829319565406069/26C2A34B2D036DB3A20F0DF1F48D5727F8D67C36/",
+    "size_mb": 2.5,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3858664703.zip",
+    "cat": "Characters"
+  },
+  {
+    "id": "3859253073",
+    "title": "Terrorpin",
+    "icon": "https://images.steamusercontent.com/ugc/9287640344002060911/60A11FA1502B21B203B8E797057305D8D6B634E9/",
+    "size_mb": 0.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3859253073.zip",
+    "cat": "Other"
+  },
+  {
+    "id": "3859266536",
+    "title": "The Pool",
+    "icon": "https://images.steamusercontent.com/ugc/17734295095898247306/E76AF5CB8A8BADFC5C99D803A5E1825A6653ABF1/",
+    "size_mb": 3.1,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3859266536.zip",
+    "cat": "Stages"
+  },
+  {
+    "id": "3859776701",
+    "title": "Gael",
+    "icon": "https://images.steamusercontent.com/ugc/9343140675575638898/594B237CE443ACF8B827A11452CA2824F435FCDE/",
+    "size_mb": 2.0,
+    "download_url": "https://github.com/ahmedrobin2112-oss/ROA-android-port-mods/releases/download/mods/3859776701.zip",
+    "cat": "Characters"
   }
 ]
